@@ -1,0 +1,16 @@
+# Proteus Backups and Autosaves
+*.pdsbak
+*.Backup
+"Backup Of *"
+"Autosave Of *"
+
+# Simulation & Build Output
+*.hex
+*.mwi
+*.dbk
+*.cof
+*.dbg
+
+# Local user preferences
+*.workspace
+*.lock
